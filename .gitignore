@@ -16,3 +16,4 @@ mutants.out*/
 .wrangler/
 .agents/evidence/
 .worktrees/
+.eng-evidence/
